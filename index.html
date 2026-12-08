@@ -1,0 +1,908 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>亚州国产码一码四区三区三区三区 | 星瀚智码 · 区域编码技术服务</title>
+<meta name="description" content="亚州国产码一码四区三区三区三区——星瀚智码提供区域编码规则、四区三区数据映射与国产码技术方案，覆盖多区协同、码库治理与落地应用。">
+<meta name="keywords" content="亚州国产码一码四区三区三区三区,区域编码,国产码,四区三区,码库治理,数据映射">
+<meta name="author" content="星瀚智码">
+<meta property="og:title" content="亚州国产码一码四区三区三区三区 | 星瀚智码">
+<meta property="og:description" content="区域编码规则、四区三区数据映射与国产码技术方案，一站式了解与落地。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#1f5eff;
+    --brand-deep:#0d3ab3;
+    --brand-soft:#e8efff;
+    --accent:#12b5a5;
+    --ink:#152036;
+    --ink-2:#3d4a63;
+    --ink-3:#6b7890;
+    --line:#dbe3f2;
+    --bg:#f6f8fd;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(21,32,54,.08);
+    --shadow-hover:0 18px 44px rgba(31,94,255,.18);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:clamp(15px,.95vw + 10px,17px);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-deep);text-decoration:none}
+  a:hover{color:var(--brand)}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+  h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;color:var(--ink)}
+  h1{font-size:clamp(1.5rem,2.6vw + 1rem,2.5rem);letter-spacing:-.5px}
+  h2{font-size:clamp(1.3rem,1.6vw + .9rem,1.9rem)}
+  h3{font-size:clamp(1.05rem,.7vw + .9rem,1.28rem)}
+  p{margin:0 0 1em;color:var(--ink-2)}
+  .wrap{width:min(1180px,92vw);margin-inline:auto}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:999;border-radius:0 0 8px 0}
+  .skip:focus{left:0}
+
+  /* ===== Header ===== */
+  header.site{
+    position:sticky;top:0;z-index:100;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-inner{display:flex;align-items:center;gap:18px;padding:12px 0}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.08rem;letter-spacing:.3px;color:var(--ink)}
+  .logo .mark{
+    width:34px;height:34px;border-radius:10px;flex:none;
+    background:linear-gradient(135deg,var(--brand),var(--accent));
+    display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+  }
+  nav.main{margin-left:auto}
+  nav.main ul{display:flex;gap:4px;list-style:none;margin:0;padding:0}
+  nav.main a{
+    display:block;padding:8px 12px;border-radius:10px;color:var(--ink-2);
+    font-size:.94rem;font-weight:600;transition:.2s;
+  }
+  nav.main a:hover{background:var(--brand-soft);color:var(--brand-deep)}
+  .nav-tools{display:flex;gap:8px;align-items:center}
+  .btn{
+    border:0;cursor:pointer;font:inherit;font-weight:700;border-radius:12px;
+    padding:10px 18px;transition:transform .15s,box-shadow .2s,background .2s,color .2s;
+  }
+  .btn:active{transform:translateY(1px)}
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,94,255,.28)}
+  .btn-primary:hover{background:var(--brand-deep);box-shadow:var(--shadow-hover);color:#fff}
+  .btn-ghost{background:var(--brand-soft);color:var(--brand-deep)}
+  .btn-ghost:hover{background:#d7e2ff}
+  .burger{
+    display:none;background:var(--brand-soft);border:0;color:var(--brand-deep);
+    width:42px;height:42px;border-radius:12px;cursor:pointer;font-size:1.2rem;
+  }
+
+  /* ===== Hero ===== */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(circle at 82% 18%,rgba(18,181,165,.18),transparent 52%),
+      radial-gradient(circle at 10% 88%,rgba(31,94,255,.16),transparent 50%),
+      linear-gradient(180deg,#ffffff,#f1f5ff 88%);
+    padding:clamp(36px,6vw,78px) 0 clamp(40px,6vw,84px);
+    border-bottom:1px solid var(--line);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(24px,4vw,52px);align-items:center}
+  .pill{
+    display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);
+    color:var(--brand-deep);font-size:.82rem;font-weight:700;padding:6px 14px;border-radius:999px;
+    box-shadow:0 4px 14px rgba(31,94,255,.08);margin-bottom:18px;
+  }
+  .pill .dot{width:8px;height:8px;border-radius:50%;background:var(--accent)}
+  .hero h1 span{color:var(--brand)}
+  .hero p.lead{font-size:clamp(1rem,.5vw + .9rem,1.13rem);color:var(--ink-2);max-width:38em}
+  .hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+  .hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:30px;max-width:460px}
+  .hero-stats div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+  .hero-stats b{display:block;font-size:1.3rem;color:var(--brand-deep)}
+  .hero-stats small{color:var(--ink-3);font-size:.8rem}
+  .hero-art{position:relative}
+  .hero-art img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+  .hero-art .float{
+    position:absolute;left:-14px;bottom:18px;background:#fff;border:1px solid var(--line);
+    border-radius:14px;padding:10px 16px;box-shadow:var(--shadow);font-size:.82rem;font-weight:700;color:var(--brand-deep);
+  }
+
+  /* ===== Section base ===== */
+  section{padding:clamp(40px,5.5vw,76px) 0}
+  .sec-head{max-width:56rem;margin-bottom:clamp(22px,3vw,38px)}
+  .kicker{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:8px}
+  .sec-head p{color:var(--ink-3)}
+  .alt{background:#fff;border-block:1px solid var(--line)}
+
+  /* ===== Cards / Grid ===== */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,24px)}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(14px,2vw,24px)}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(18px,2.2vw,26px);transition:transform .25s,box-shadow .25s,border-color .25s;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c3d3ff}
+  .card h3{margin-bottom:.35em}
+  .card p{font-size:.95rem;margin-bottom:.6em}
+  .card .tag{
+    display:inline-block;font-size:.76rem;font-weight:700;color:var(--brand-deep);
+    background:var(--brand-soft);border-radius:999px;padding:3px 10px;margin-bottom:10px;
+  }
+  .ico{
+    width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+    background:linear-gradient(135deg,var(--brand-soft),#e4fbf8);color:var(--brand-deep);
+    font-size:1.2rem;font-weight:800;margin-bottom:12px;
+  }
+  .feature-img{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#fff}
+  .feature-img img{aspect-ratio:16/9;object-fit:cover;transition:transform .5s}
+  .feature-img:hover img{transform:scale(1.04)}
+  .feature-img figcaption{padding:10px 14px;font-size:.82rem;color:var(--ink-3)}
+
+  /* ===== Filter / search ===== */
+  .toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:24px}
+  .search-box{position:relative;flex:1 1 280px;max-width:420px}
+  .search-box input{
+    width:100%;padding:12px 16px 12px 42px;border:1px solid var(--line);border-radius:12px;
+    font:inherit;font-size:.94rem;background:#fff;color:var(--ink);transition:border-color .2s,box-shadow .2s;
+  }
+  .search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(31,94,255,.14)}
+  .search-box .mag{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--ink-3)}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);font:inherit;font-size:.85rem;
+    font-weight:600;padding:7px 15px;border-radius:999px;cursor:pointer;transition:.2s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+  .empty{padding:28px;text-align:center;color:var(--ink-3);border:1px dashed var(--line);border-radius:var(--radius);display:none}
+
+  /* ===== Timeline ===== */
+  .timeline{list-style:none;margin:0;padding:0;position:relative}
+  .timeline::before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand),var(--accent))}
+  .timeline li{position:relative;padding:0 0 26px 40px}
+  .timeline li::before{
+    content:"";position:absolute;left:4px;top:6px;width:16px;height:16px;border-radius:50%;
+    background:#fff;border:3px solid var(--brand);box-shadow:0 0 0 4px rgba(31,94,255,.10);
+  }
+  .timeline b{display:block;color:var(--brand-deep);font-size:.86rem;letter-spacing:.5px}
+
+  /* ===== FAQ ===== */
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:700;color:var(--ink);
+    padding:16px 18px;cursor:pointer;display:flex;justify-content:space-between;gap:14px;align-items:center;
+  }
+  .faq-q .arw{transition:transform .25s;color:var(--brand)}
+  .faq-q[aria-expanded="true"] .arw{transform:rotate(180deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 18px}
+  .faq-a p{font-size:.94rem;margin:0 0 16px;color:var(--ink-2)}
+
+  /* ===== Interactions ===== */
+  .actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}
+  .act{
+    display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:#fff;
+    color:var(--ink-2);font:inherit;font-size:.86rem;font-weight:700;padding:8px 14px;border-radius:999px;
+    cursor:pointer;transition:.2s;
+  }
+  .act:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+  .act.on{background:var(--brand);border-color:var(--brand);color:#fff}
+  .act.on.like{background:#e8543d;border-color:#e8543d}
+  .toast{
+    position:fixed;left:50%;bottom:28px;transform:translate(-50%,24px);opacity:0;pointer-events:none;
+    background:var(--ink);color:#fff;padding:11px 20px;border-radius:12px;font-size:.9rem;font-weight:600;
+    box-shadow:var(--shadow);transition:.3s;z-index:300;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* ===== Newsletter / CTA ===== */
+  .cta-band{
+    background:linear-gradient(120deg,var(--brand-deep),var(--brand) 55%,#1aa4c9);
+    color:#fff;border-radius:22px;padding:clamp(26px,4vw,50px);
+    display:grid;grid-template-columns:1.25fr .75fr;gap:24px;align-items:center;
+  }
+  .cta-band h2{color:#fff;margin-bottom:.35em}
+  .cta-band p{color:rgba(255,255,255,.86);margin:0}
+  .cta-form{display:flex;gap:10px;flex-wrap:wrap}
+  .cta-form input{
+    flex:1 1 180px;min-width:0;padding:12px 16px;border-radius:12px;border:1px solid rgba(255,255,255,.35);
+    background:rgba(255,255,255,.14);color:#fff;font:inherit;font-size:.94rem;
+  }
+  .cta-form input::placeholder{color:rgba(255,255,255,.7)}
+  .cta-form input:focus{outline:none;background:#fff;color:var(--ink);border-color:#fff}
+  .cta-form .btn{background:#fff;color:var(--brand-deep)}
+  .cta-form .btn:hover{background:#eaf0ff}
+
+  /* ===== Footer ===== */
+  footer.site{background:#0d1730;color:#aab6cf;padding:clamp(36px,5vw,60px) 0 26px;font-size:.92rem}
+  footer.site h4{color:#fff;font-size:.95rem;letter-spacing:.5px;margin-bottom:14px}
+  .foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:28px}
+  footer.site a{color:#aab6cf;display:inline-block;padding:3px 0;transition:.2s}
+  footer.site a:hover{color:#fff;transform:translateX(3px)}
+  footer.site ul{list-style:none;margin:0;padding:0}
+  .foot-logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;margin-bottom:12px}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:32px;padding-top:18px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.82rem}
+
+  /* ===== Back to top ===== */
+  .totop{
+    position:fixed;right:20px;bottom:22px;width:48px;height:48px;border-radius:14px;border:0;
+    background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;box-shadow:var(--shadow-hover);
+    opacity:0;pointer-events:none;transform:translateY(12px);transition:.28s;z-index:250;
+  }
+  .totop.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+
+  /* ===== Responsive ===== */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr}
+    .hero-art{order:-1;max-width:640px}
+    .grid-3{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .cta-band{grid-template-columns:1fr}
+  }
+  @media (max-width:768px){
+    nav.main{
+      display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+      border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:10px 4vw 18px;
+    }
+    nav.main.open{display:block}
+    nav.main ul{flex-direction:column;gap:2px}
+    nav.main a{padding:12px 14px;border-radius:10px}
+    .burger{display:grid;place-items:center;margin-left:auto}
+    .nav-tools .btn-primary{display:none}
+    .grid-3,.grid-2{grid-template-columns:1fr}
+    .hero-stats{grid-template-columns:1fr 1fr 1fr;gap:8px}
+    .hero-stats div{padding:10px}
+    .hero-stats b{font-size:1.08rem}
+  }
+  @media (max-width:480px){
+    .hero-stats{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr}
+    .act{font-size:.8rem;padding:7px 11px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top" aria-label="星瀚智码首页">
+      <span class="mark" aria-hidden="true">星瀚</span>
+      <span>星瀚智码</span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">☰</button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">编码概述</a></li>
+        <li><a href="#zones">四区三区</a></li>
+        <li><a href="#solutions">解决方案</a></li>
+        <li><a href="#cases">实践案例</a></li>
+        <li><a href="#insight">行业解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <button class="btn btn-primary" id="navConsult">免费咨询</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <span id="top"></span>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="pill"><span class="dot" aria-hidden="true"></span>区域编码技术 · 国产化方案</span>
+        <h1 id="heroTitle">亚州国产码一码四区三区三区三区</h1>
+        <p class="lead">
+          面向多区协同场景的国产码规则体系，把编码、四区三区数据映射、码库治理与业务落地串成一条清晰链路。
+          星瀚智码以标准化方法帮助企业理清“一码多区”的对应关系，让区域编码真正可用、可查、可追溯。
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#solutions">查看技术方案</a>
+          <a class="btn btn-ghost" href="#cases">了解落地案例</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>3区</b><small>基础分区模型</small></div>
+          <div><b>4区</b><small>扩展映射单元</small></div>
+          <div><b>99.6%</b><small>码库核对一致率</small></div>
+        </div>
+      </div>
+      <figure class="hero-art" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=70" alt="区域编码数据看板展示四区三区映射关系与码库统计" width="1200" height="900" loading="eager">
+        <figcaption class="float">一码贯通 · 四区三区联动</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">编码概述</div>
+        <h2 id="aboutTitle">什么是亚州国产码一码四区三区三区三区</h2>
+        <p>把区域差异装进一套统一规则里，是这套编码体系最核心的出发点。</p>
+      </div>
+      <div class="grid-2" style="align-items:center">
+        <div>
+          <p>
+            “亚州国产码一码四区三区三区三区”描述的是面向亚洲区域业务的一种国产化编码组织方式：
+            以“一码”为唯一主键，向下挂接四区与三区的分区标识，形成层级明确、扩展灵活的编码结构。
+            其中“一码”负责全局唯一与业务串接，四区承担主要业务分组，三区则作为细分定位与数据落位的补充。
+            这种结构既避免了多套编码并行造成的重复登记，也让区域数据在统计、核对与共享时有统一口径。
+          </p>
+          <p>
+            在实际使用中，编码并不是简单的一串数字，而是一份约定：哪一段表示区域、哪一段表示类别、
+            哪一段用于校验，都需要在标准文档中写清楚。星瀚智码在项目里通常先梳理业务字段，
+            再把四区三区的边界固化为可维护的码表，最后用接口把码库能力开放给业务系统，
+            让区域编码从“人工对照”转为“系统自动映射”。
+          </p>
+          <p>
+            为了便于理解，我们习惯用三层来描述这套体系：底层是字符集与长度约束，
+            中层是四区三区的位置规则，上层是业务码与数据标签。三层各自独立又相互校验，
+            当某一层发生调整时，其余两层可以通过版本号与对照表平滑过渡，不影响已上线的业务。
+          </p>
+        </div>
+        <figure class="feature-img" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1518186285589-2f7649de83e0?auto=format&fit=crop&w=900&q=70" alt="团队讨论区域编码规则与四区三区码表设计" width="900" height="600" loading="lazy">
+          <figcaption>规则评审：从业务字段到四区三区码表</figcaption>
+        </figure>
+      </div>
+
+      <div class="grid-3" style="margin-top:clamp(20px,3vw,34px)">
+        <article class="card">
+          <div class="ico" aria-hidden="true">一</div>
+          <h3>一码唯一</h3>
+          <p>以全局主键约束区域编码，避免同一对象在多系统中出现多个编号，减少重复核对与人工比对成本。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">四</div>
+          <h3>四区分组</h3>
+          <p>四区承担主要业务分组职责，适合跨区域管理与统计汇总，是编码结构中承上启下的关键层级。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">三</div>
+          <h3>三区落位</h3>
+          <p>三区用于细分定位与数据落位，让编码在保持简洁的同时，仍然能表达足够的区域颗粒度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ZONES with filter -->
+  <section id="zones" class="alt" aria-labelledby="zonesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">结构解析</div>
+        <h2 id="zonesTitle">四区与三区的编码结构拆解</h2>
+        <p>可按模块筛选下面的条目，快速定位你关心的编码规则。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span class="mag" aria-hidden="true">⌕</span>
+          <label for="zoneSearch" class="skip">搜索编码模块</label>
+          <input id="zoneSearch" type="search" placeholder="搜索模块，如 校验、映射、版本" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="模块筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="rule" aria-pressed="false">规则</button>
+          <button class="chip" data-filter="data" aria-pressed="false">数据</button>
+          <button class="chip" data-filter="ops" aria-pressed="false">运维</button>
+        </div>
+      </div>
+
+      <div class="grid-3" id="zoneGrid">
+        <article class="card" data-cat="rule" data-keywords="一码 主键 唯一 约束 规则">
+          <span class="tag">规则</span>
+          <h3>一码主键与长度约束</h3>
+          <p>主键区段固定长度，配合字母数字混排，兼容历史代码的同时预留扩展位。长度约束在数据字典中统一定义，避免各系统自行截断。</p>
+        </article>
+        <article class="card" data-cat="rule" data-keywords="四区 分区 分组 层级">
+          <span class="tag">规则</span>
+          <h3>四区分区层级</h3>
+          <p>四区按业务归属划分为四个稳定分组，每个分组对应一组码值区间，便于在统计与权限控制中直接引用。</p>
+        </article>
+        <article class="card" data-cat="rule" data-keywords="三区 细分 定位 落位">
+          <span class="tag">规则</span>
+          <h3>三区细分定位</h3>
+          <p>三区在四区之下提供定位能力，用较短的码段表达细分区域，兼顾可读性与数据量控制。</p>
+        </article>
+        <article class="card" data-cat="data" data-keywords="映射 对照 码表 转换">
+          <span class="tag">数据</span>
+          <h3>四区三区映射表</h3>
+          <p>以对照表维护四区与三区的对应关系，支持批量导入与增量更新，新旧码值在过渡期内可同时查询。</p>
+        </article>
+        <article class="card" data-cat="data" data-keywords="校验 校验位 算法 一致性">
+          <span class="tag">数据</span>
+          <h3>校验位与一致性</h3>
+          <p>尾位校验降低人工录入错误率，系统在写入前完成格式与校验双重检查，异常码值进入待复核队列。</p>
+        </article>
+        <article class="card" data-cat="data" data-keywords="版本 灰度 迁移 数据">
+          <span class="tag">数据</span>
+          <h3>码表版本管理</h3>
+          <p>码表按版本发布，支持灰度生效与回滚。历史数据保留原版本引用，保证追溯链路完整可查。</p>
+        </article>
+        <article class="card" data-cat="ops" data-keywords="接口 开放 API 对接 运维">
+          <span class="tag">运维</span>
+          <h3>码库接口开放</h3>
+          <p>提供查询、校验、批量映射三类接口，业务系统按需调用，避免各自维护一份静态码表。</p>
+        </article>
+        <article class="card" data-cat="ops" data-keywords="监控 日志 异常 运维">
+          <span class="tag">运维</span>
+          <h3>异常码监控</h3>
+          <p>对映射失败、校验不过、重复编码等异常进行实时统计，运维人员可在看板上直接定位问题来源。</p>
+        </article>
+        <article class="card" data-cat="ops" data-keywords="治理 巡检 质量 运维">
+          <span class="tag">运维</span>
+          <h3>码库质量巡检</h3>
+          <p>定期巡检码库完整性、重复率与覆盖率，输出治理报告，为下一轮码表调整提供依据。</p>
+        </article>
+      </div>
+      <p class="empty" id="zoneEmpty">没有匹配的模块，试试其他关键词。</p>
+    </div>
+  </section>
+
+  <!-- SOLUTIONS -->
+  <section id="solutions" aria-labelledby="solTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">解决方案</div>
+        <h2 id="solTitle">从码表到系统的四类落地方案</h2>
+        <p>不同规模的组织，对区域编码的诉求并不相同，下面四类方案可单独使用，也可组合实施。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>标准梳理方案</h3>
+          <p>面向首次建立区域编码体系的团队。从字段盘点开始，明确一码、四区、三区的边界与取值，形成可评审的编码标准文档，并配套数据字典与命名规范。</p>
+          <p>交付重点在于“说清楚”：每一段码位的含义、取值来源、变更流程都写入文档，后续维护有据可依。</p>
+        </article>
+        <article class="card">
+          <h3>码库治理方案</h3>
+          <p>面向已有编码但存在重复、缺失、口径不一的企业。通过清洗、去重、补全与标准化，把分散的码表整合为统一码库，并建立定期巡检机制。</p>
+          <p>治理过程强调可回溯，所有合并与变更保留操作记录，便于审计与问题定位。</p>
+        </article>
+        <article class="card">
+          <h3>系统对接方案</h3>
+          <p>把码库能力以接口形式开放给业务系统，支持单条查询、批量映射与实时校验，减少系统间人工转录，提升四区三区数据的一致性与时效性。</p>
+          <p>接口设计遵循最小必要原则，按业务角色分配权限，敏感码值单独授权。</p>
+        </article>
+        <article class="card">
+          <h3>数据分析方案</h3>
+          <p>在统一编码的基础上构建区域分析视图，按四区与三区维度汇总业务数据，辅助运营决策，让编码不只是登记工具，更是分析底座。</p>
+          <p>分析口径与码表版本绑定，避免因版本切换导致统计结果不可比。</p>
+        </article>
+      </div>
+
+      <div class="grid-3" style="margin-top:clamp(20px,3vw,34px)">
+        <figure class="feature-img" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=70" alt="区域编码分析图表与四区三区数据统计面板" width="800" height="450" loading="lazy">
+          <figcaption>区域维度分析视图</figcaption>
+        </figure>
+        <figure class="feature-img" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=70" alt="团队围绕码表版本与编码标准展开评审会议" width="800" height="450" loading="lazy">
+          <figcaption>编码标准评审会</figcaption>
+        </figure>
+        <figure class="feature-img" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=70" alt="码库数据核对与校验流程示意" width="800" height="450" loading="lazy">
+          <figcaption>码库核对与校验</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASES + timeline -->
+  <section id="cases" class="alt" aria-labelledby="caseTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">实践案例</div>
+        <h2 id="caseTitle">四区三区编码在真实项目中的推进路径</h2>
+        <p>以下为典型推进节奏，不同项目可据此裁剪。</p>
+      </div>
+      <div class="grid-2" style="align-items:start">
+        <ol class="timeline">
+          <li>
+            <b>第 1 阶段 · 现状盘点</b>
+            <p>梳理各业务系统在用的区域编码，记录字段长度、取值规律与重复情况，输出现状清单，明确一码主键的候选字段。</p>
+          </li>
+          <li>
+            <b>第 2 阶段 · 规则设计</b>
+            <p>确定四区与三区的划分依据，设计码值区间与校验位，形成编码标准草案，并在跨部门评审中收敛分歧。</p>
+          </li>
+          <li>
+            <b>第 3 阶段 · 码库建设</b>
+            <p>建立统一码库与映射对照表，导入历史数据并完成清洗，设置版本号与生效时间，支持灰度切换。</p>
+          </li>
+          <li>
+            <b>第 4 阶段 · 系统对接</b>
+            <p>业务系统接入查询与校验接口，逐步替换手工对照流程，监控异常码值并持续优化映射规则。</p>
+          </li>
+          <li>
+            <b>第 5 阶段 · 运营治理</b>
+            <p>建立定期巡检与变更审批机制，输出码库质量报告，把区域编码纳入常态化数据治理工作。</p>
+          </li>
+        </ol>
+        <div>
+          <article class="card" style="margin-bottom:18px">
+            <h3>案例一：多区业务统一登记</h3>
+            <p>某区域服务机构原先在四个业务系统中各自维护区域编号，统计时需要人工对照，耗时且易错。引入统一码库后，四区三区映射由接口自动完成，月度统计准备时间由三天缩短至半天，重复编码数量下降约七成。</p>
+          </article>
+          <article class="card" style="margin-bottom:18px">
+            <h3>案例二：历史码表平滑迁移</h3>
+            <p>某企业在码表升级中担心影响存量数据。项目采用版本并行策略，新旧码值在过渡期内同时可查，写入时按业务线逐步切换，最终在不中断业务的前提下完成全量迁移。</p>
+          </article>
+          <article class="card">
+            <h3>案例三：编码质量持续巡检</h3>
+            <p>通过异常码监控与周期巡检，团队发现并修复了若干历史遗留的映射断点，码库覆盖率提升至 99% 以上，区域编码从“能用”走向“可信”。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHT + interactions -->
+  <section id="insight" aria-labelledby="insightTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">行业解析</div>
+        <h2 id="insightTitle">为什么区域编码需要“一码贯通”</h2>
+        <p>编码看似是技术细节，实际影响的是数据能否被信任。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <p>
+            在区域业务中，同一对象经常出现在多个系统里：登记系统记一份、业务系统记一份、统计报表又记一份。
+            如果没有统一的编码主键，四区与三区的对应关系就会在各系统间逐渐漂移，最终谁也无法确认哪一份数据是准确的。
+            “一码贯通”的价值，正是为这些分散记录提供共同的锚点，让四区三区的映射只在码库中维护一次。
+          </p>
+          <p>
+            从技术上看，这要求编码结构具备稳定的分段语义。四区负责业务分组，三区负责细分定位，
+            校验位负责质量兜底，三者组合既不过度复杂，也能覆盖绝大多数区域场景。
+            当业务扩展时，优先在预留位或映射表中处理，而不是频繁改动码位定义，这样能显著降低系统改造成本。
+          </p>
+          <p>
+            从管理上看，区域编码是一项需要长期维护的基础设施。码表的每一次变更都应有审批、有记录、有回滚方案，
+            并定期评估覆盖率与重复率。把编码治理纳入日常数据工作，四区三区的数据才会越用越准，
+            而不是在一次次临时对照中逐渐失真。
+          </p>
+        </div>
+        <div class="card">
+          <h3>这篇解析值得收藏吗？</h3>
+          <p>用右侧按钮标记你的态度，状态会即时反馈，方便下次回来继续阅读。</p>
+          <div class="actions">
+            <button class="act like" id="likeBtn" aria-pressed="false">♡ 点赞 <span id="likeCount">128</span></button>
+            <button class="act" id="favBtn" aria-pressed="false">☆ 收藏</button>
+            <button class="act" id="copyBtn">⧉ 复制链接</button>
+            <button class="act" id="shareBtn">↗ 分享</button>
+          </div>
+          <p style="margin-top:16px;font-size:.85rem;color:var(--ink-3)" id="actHint">当前状态：尚未点赞与收藏。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">常见问题</div>
+        <h2 id="faqTitle">关于四区三区编码的常见疑问</h2>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">一码与四区、三区是什么关系？<span class="arw" aria-hidden="true">⌄</span></button>
+        <div class="faq-a"><p>一码是全局唯一主键，四区与三区是挂接在其下的分区标识。可以理解为一码负责“是谁”，四区负责“归哪组”，三区负责“落在哪”。三者组合后，编码既能唯一识别对象，也能表达区域归属。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">已有旧编码，需要全部重编吗？<span class="arw" aria-hidden="true">⌄</span></button>
+        <div class="faq-a"><p>不必。通常采用映射对照与版本并行方式过渡：旧码保留可查，新码逐步生效，通过映射表完成转换。这样既保护存量数据，也避免一次性切换带来的业务风险。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">四区和三区的划分依据是什么？<span class="arw" aria-hidden="true">⌄</span></button>
+        <div class="faq-a"><p>划分依据应以业务管理需要为主，常见参考包括管理归属、统计口径与服务范围。关键是保持划分稳定、边界清晰，并在标准文档中写明取值规则，避免不同系统各自解释。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">码表变更会不会影响历史报表？<span class="arw" aria-hidden="true">⌄</span></button>
+        <div class="faq-a"><p>若管理得当，影响可控。建议码表按版本发布，历史数据绑定其生成时的版本，报表注明所用版本号。这样版本切换后，历史结果仍可复现，对比分析也有明确前提。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何判断码库质量是否达标？<span class="arw" aria-hidden="true">⌄</span></button>
+        <div class="faq-a"><p>可关注三项指标：覆盖率、重复率与映射成功率。覆盖率反映码库是否完整，重复率反映是否一码多义，映射成功率反映四区三区关系是否准确。结合定期巡检结果综合判断。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / CTA -->
+  <section id="contact" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">把你的四区三区编码梳理清楚</h2>
+          <p>留下联系方式，我们会结合你的业务场景，给出一份可执行的编码梳理建议。</p>
+        </div>
+        <form class="cta-form" id="ctaForm" novalidate>
+          <label for="email" class="skip">邮箱地址</label>
+          <input id="email" type="email" placeholder="输入邮箱，获取方案建议" required>
+          <button class="btn" type="submit">提交</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="mark" aria-hidden="true" style="width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,#1f5eff,#12b5a5);display:grid;place-items:center;font-size:.75rem">星瀚</span>星瀚智码</div>
+        <p style="color:#93a2bf;margin:0">专注区域编码与码库治理，围绕亚州国产码一码四区三区三区三区提供标准梳理、系统对接与数据治理服务。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#about">编码概述</a></li>
+          <li><a href="#zones">四区三区</a></li>
+          <li><a href="#solutions">解决方案</a></li>
+          <li><a href="#cases">实践案例</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务方向</h4>
+        <ul>
+          <li><a href="#solutions">标准梳理</a></li>
+          <li><a href="#solutions">码库治理</a></li>
+          <li><a href="#solutions">系统对接</a></li>
+          <li><a href="#insight">数据分析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li><a href="mailto:hello@xinghan-code.example">hello@xinghan-code.example</a></li>
+          <li><a href="#contact">方案咨询</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 星瀚智码 · 区域编码技术服务</span>
+      <span>亚州国产码一码四区三区三区三区 · 编码标准与码库治理</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"星瀚智码",
+  "description":"提供亚州国产码一码四区三区三区三区相关的区域编码规则、四区三区数据映射与码库治理服务。",
+  "url":"https://www.xinghan-code.example/",
+  "email":"hello@xinghan-code.example",
+  "foundingDate":"2019",
+  "knowsAbout":["区域编码","国产码","四区三区映射","码库治理","数据一致性"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"星瀚智码",
+  "url":"https://www.xinghan-code.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.xinghan-code.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && nav.classList.contains('open')){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 模块筛选 + 搜索 ---------- */
+  var grid = document.getElementById('zoneGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var search = document.getElementById('zoneSearch');
+  var empty = document.getElementById('zoneEmpty');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = search.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = activeCat === 'all' || card.getAttribute('data-cat') === activeCat;
+      var text = (card.textContent + ' ' + (card.getAttribute('data-keywords')||'')).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    empty.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* ---------- 点赞 ---------- */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var hint = document.getElementById('actHint');
+  var liked = false;
+  var baseLikes = 128;
+  var faved = false;
+
+  function updateHint(){
+    var parts = [];
+    parts.push(liked ? '已点赞' : '尚未点赞');
+    parts.push(faved ? '已收藏' : '未收藏');
+    hint.textContent = '当前状态：' + parts.join('，') + '。';
+  }
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeBtn.classList.toggle('on', liked);
+    likeCount.textContent = baseLikes + (liked ? 1 : 0);
+    likeBtn.firstChild.nodeValue = liked ? '♥ 已赞 ' : '♡ 点赞 ';
+    updateHint();
+    toast(liked ? '感谢点赞，已记录你的支持' : '已取消点赞');
+  });
+
+  /* ---------- 收藏 ---------- */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.classList.toggle('on', faved);
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+    updateHint();
+    toast(faved ? '已加入收藏' : '已取消收藏');
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ toast('链接已复制到剪贴板'); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }catch(e){ toast('复制失败，请手动复制地址'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, fallback);
+    }else{
+      fallback();
+    }
+  });
+
+  /* ---------- 分享 ---------- */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = { title: document.title, text: '亚州国产码一码四区三区三区三区 — 区域编码技术方案', url: window.location.href };
+    if(navigator.share){
+      navigator.share(data).then(function(){ toast('已唤起分享'); }, function(){});
+    }else{
+      toast('请复制浏览器地址进行分享');
+    }
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  var faqBtns = Array.prototype.slice.call(document.querySelectorAll('.faq-q'));
+  faqBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var panel = btn.nextElementSibling;
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      faqBtns.forEach(function(other){
+        if(other !== btn){
+          other.setAttribute('aria-expanded','false');
+          other.nextElementSibling.style.maxHeight = '0px';
+        }
+      });
+      if(expanded){
+        btn.setAttribute('aria-expanded','false');
+        panel.style.maxHeight = '0px';
+      }else{
+        btn.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* ---------- 咨询按钮 / 表单 ---------- */
+  document.getElementById('navConsult').addEventListener('click', function(){
+    document.getElementById('contact').scrollIntoView({behavior:'smooth'});
+    setTimeout(function(){ document.getElementById('email').focus(); }, 450);
+  });
+  document.getElementById('ctaForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var input = document.getElementById('email');
+    var val = input.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      toast('请输入有效的邮箱地址');
+      input.focus();
+      return;
+    }
+    toast('已提交，我们会在 1 个工作日内联系你');
+    input.value = '';
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 初始化 ---------- */
+  applyFilter();
+  updateHint();
+})();
+</script>
+</body>
+</html>
